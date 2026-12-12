@@ -126,3 +126,4 @@ nav:
   - Troubleshooting:
     - troubleshooting/index.md
     - troubleshooting/are-vipms-online-services-down.md
+    - troubleshooting/labview-installation-directory-not-writable.md
